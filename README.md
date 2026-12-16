@@ -5,7 +5,10 @@
 ![Poppler](https://img.shields.io/badge/Poppler-PDF_Parser-e67e22?style=for-the-badge)
 ![UNIFEI](https://img.shields.io/badge/UNIFEI-AEDS_II-1f618d?style=for-the-badge)
 
-Sistema de **indexação e busca textual em múltiplos documentos PDF** desenvolvido em **C++** utilizando uma estrutura de **Trie Compacta (`CompactTrie`)** e a biblioteca **Poppler** para extração de texto. Trabalho final da disciplina **Algoritmos e Estruturas de Dados II (AEDS II)** na **UNIFEI – Campus Itabira**.
+Sistema de **indexação e busca textual em múltiplos documentos PDF** desenvolvido em **C++** utilizando uma estrutura de **Trie Compacta (`CompactTrie`)** e a biblioteca **Poppler** para extração de texto. Trabalho final da disciplina **Algoritmos e Estruturas de Dados II (AEDS II)** realizado no **semestre 2024.1** na **UNIFEI – Campus Itabira**.
+
+> [!TIP]
+> **📊 Apresentação do Projeto (Destaque):** Confira o passo a passo visual da arquitetura, funcionamento da Trie Compacta e resultados nos slides de defesa em [**`docs/Slide_AEDSII.pdf`**](docs/Slide_AEDSII.pdf) (e o relatório completo em [`docs/Trabalho_AEDSII.pdf`](docs/Trabalho_AEDSII.pdf)).
 
 ---
 
@@ -42,8 +45,10 @@ Trabalho-AEDS2/
 
 ---
 
-## 👤 Autor
+## 👥 Integrantes do Grupo
 
-**Robson Dias Carvalho Soares**  
-Estudante de Engenharia de Computação — UNIFEI (Campus Itabira)  
-> Trabalho acadêmico — Algoritmos e Estruturas de Dados II (2024.1)
+- **Itallo Lobo Carneiro Leite**
+- **Pedro Fernandes Aguiar**
+- **Robson Dias Carvalho Soares**
+
+> Trabalho acadêmico realizado no **semestre 2024.1** — Algoritmos e Estruturas de Dados II (AEDS II) — UNIFEI Campus Itabira.
