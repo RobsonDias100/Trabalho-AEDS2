@@ -1,0 +1,12 @@
+# Visual Studio / C++ build artifacts
+x64/
+Debug/
+Release/
+.vs/
+*.exe
+*.obj
+*.pdb
+*.user
+*.ipch
+.DS_Store
+Thumbs.db
