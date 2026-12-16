@@ -23,12 +23,15 @@ Sistema de **indexação e busca textual em múltiplos documentos PDF** desenvol
 ```text
 Trabalho-AEDS2/
 ├── main.cpp                   # Implementação completa da Trie Compacta, normalização e parser PDF
-├── Trabalho_AEDSII.pdf        # Relatório técnico completo do trabalho
-├── Slide_AEDSII.pdf           # Apresentação de defesa do projeto
+├── docs/
+│   ├── Trabalho_AEDSII.pdf    # Relatório técnico completo do trabalho
+│   └── Slide_AEDSII.pdf       # Apresentação de defesa do projeto
+├── samples/                   # Documentos PDF de exemplo para testes de indexação
 ├── TrabAeds2.sln / .vcxproj   # Arquivos de projeto Visual Studio
-├── vcpkg.json                 # Gerenciamento de dependências (vcpkg)
-└── *.pdf                      # Documentos PDF de exemplo para testes de indexação
+└── vcpkg.json                 # Gerenciamento de dependências (vcpkg)
 ```
+
+> **Dica de uso:** Ao executar o programa e ser solicitado o caminho do diretório de PDFs, basta informar `./samples` para testar com os documentos de exemplo.
 
 ---
 
